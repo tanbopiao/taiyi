@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>正反合质量评审规范 · 提炼版</title>
+<!--
+本页规范（knowledge-technology）：
+1. 页面任务=机制拆解：把正反合评审方法提炼成一份可执行的标准规范文件
+2. 阅读问题=读者读完应能按三关结构独立走完一次评审，并知道何时启用哪条强制标准
+3. 视觉风格=规范文档纸面与印泥朱红：浅纸底承条文，朱红只落在编号、合题与关键箭头
+4. 视觉锚点=开场三关链路示意（正→反→合）
+5. 配色推演=材料是规范纸面与印泥：大底取纸色浅淡化 #faf9f6，墨色正文 #2b2a26，印泥朱红 #b5442d 作编号/合题/箭头的小面积强调，墨青 #3d5a66 作对读次方与表头身份色；非品牌套复刻
+6. 本页版式=编号模块（总则/六条/纪律）、对照表（源流）、细线词条（原则）、步骤纵轴（实操清单）、左右对读（闸与评审分工）
+7. 栏目标=评审方法学 · 提炼版
+8. 开场媒介=关系示意（SVG）：三关链路正→反→合，证明「未经一正一反，合题不成立」；图失败时正文三关段独立可读
+9. 图下主张=合不是折中：反方修正被吸收后，结论才升级为可出门的版本
+10. 本页附属=页末来源与限制句
+11. 首屏冒险=开场三关链路示意
+12. 示意角色=评审流程属抽象机制，无实物可拍，用矢量链路图；不配装饰真图
+-->
+<style>
+:root{
+  --bg:#faf9f6; --soft:#f1efe8; --ink:#2b2a26; --ink-soft:#6f6c63;
+  --line:#e3e0d6; --accent:#b5442d; --accent-2:#3d5a66; --warn:#a3341f; --good:#3e7a4e;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:16px;line-height:1.75;padding:0 20px 56px}
+.page{max-width:640px;margin:0 auto}
+.kicker{font-size:13px;color:var(--accent);letter-spacing:.14em;margin-top:40px;font-weight:500}
+h1{font-size:30px;line-height:1.3;font-weight:700;margin-top:6px}
+.intro{color:var(--ink-soft);font-size:15px;margin-top:10px}
+figure.hero{margin-top:26px}
+figure.hero svg{width:100%;max-width:100%;height:auto;display:block;background:var(--soft);border:1px solid var(--line);border-radius:6px}
+figcaption{font-size:14px;color:var(--ink-soft);margin-top:8px}
+figcaption strong{color:var(--ink)}
+section{margin-top:52px}
+.mod{display:flex;gap:14px;margin-top:26px}
+.mod .num{flex:0 0 auto;font-size:15px;color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent);height:26px;min-width:30px}
+.mod .body{flex:1;min-width:0}
+.mod h3{font-size:20px;font-weight:700;line-height:1.4}
+.mod p{margin-top:6px}
+.mod ul{margin-top:6px;padding-left:1.2em}
+.mod li{margin-top:4px}
+table{width:100%;border-collapse:collapse;margin-top:18px;font-size:14.5px;border:1px solid var(--line)}
+th{background:var(--soft);text-align:left;font-weight:600;padding:9px 12px;border-bottom:1px solid var(--line);color:var(--ink)}
+td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:none}
+td.t{white-space:nowrap;color:var(--accent-2);font-weight:600}
+.terms{margin-top:8px}
+.term{padding:14px 0;border-bottom:1px solid var(--line)}
+.term:last-child{border-bottom:none}
+.term b{display:block;font-size:17px}
+.term span{color:var(--ink-soft);font-size:15px}
+.steps{margin-top:14px}
+.step{position:relative;padding:0 0 22px 34px}
+.step::before{content:"";position:absolute;left:9px;top:8px;bottom:-2px;width:2px;background:var(--line)}
+.step:last-child::before{display:none}
+.step .dot{position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;background:var(--soft);border:2px solid var(--accent);color:var(--accent);font-size:12px;line-height:17px;text-align:center;font-weight:700}
+.step b{font-size:16.5px}
+.step p{color:var(--ink-soft);font-size:15px;margin-top:2px}
+.duo{display:flex;gap:16px;margin-top:18px;flex-wrap:wrap}
+.duo .col{flex:1 1 260px;min-width:0;background:var(--soft);border-radius:6px;padding:16px 18px}
+.duo h4{font-size:16px;margin-bottom:6px}
+.duo .in h4{color:var(--accent-2)}
+.duo .out h4{color:var(--accent)}
+.duo p,.duo ul{font-size:14.5px;color:var(--ink)}
+.duo ul{padding-left:1.2em;margin-top:4px}
+.duo li{margin-top:3px}
+.note{margin-top:52px;padding-top:18px;border-top:1px solid var(--line);color:var(--ink-soft);font-size:13.5px}
+.note p{margin-top:6px}
+@media (max-width:420px){
+  h1{font-size:26px}
+  .mod{gap:10px}
+}
+</style>
+</head>
+<body data-visualization-style="knowledge-technology">
+<div class="page">
+
+<p class="kicker">评审方法学 · 提炼版</p>
+<h1>正反合质量评审标准规范</h1>
+<p class="intro">判得准的前提是经得起反。本文件把体系内验证过的正反合评审方法提炼为可执行标准，适用于全部评审、判读与定谳动作。</p>
+
+<figure class="hero">
+<svg viewBox="0 0 350 178" role="img" aria-label="正反合三关链路示意：正题经反题冲和后得出合题">
+  <rect x="6" y="34" width="98" height="96" rx="6" fill="#faf9f6" stroke="#3d5a66" stroke-width="1.5"/>
+  <text x="55" y="70" text-anchor="middle" font-size="24" font-weight="700" fill="#2b2a26">正</text>
+  <text x="55" y="94" text-anchor="middle" font-size="12" fill="#6f6c63">主张 · 证据</text>
+  <text x="55" y="112" text-anchor="middle" font-size="12" fill="#6f6c63">口径可复算</text>
+  <line x1="106" y1="82" x2="126" y2="82" stroke="#b5442d" stroke-width="2.5"/>
+  <polygon points="126,82 118,77.5 118,86.5" fill="#b5442d"/>
+  <rect x="127" y="34" width="98" height="96" rx="6" fill="#faf9f6" stroke="#3d5a66" stroke-width="1.5"/>
+  <text x="176" y="70" text-anchor="middle" font-size="24" font-weight="700" fill="#2b2a26">反</text>
+  <text x="176" y="94" text-anchor="middle" font-size="12" fill="#6f6c63">反证 · 自攻</text>
+  <text x="176" y="112" text-anchor="middle" font-size="12" fill="#6f6c63">绕过 · 反例</text>
+  <line x1="227" y1="82" x2="247" y2="82" stroke="#b5442d" stroke-width="2.5"/>
+  <polygon points="247,82 239,77.5 239,86.5" fill="#b5442d"/>
+  <rect x="248" y="34" width="96" height="96" rx="6" fill="#b5442d"/>
+  <text x="296" y="70" text-anchor="middle" font-size="24" font-weight="700" fill="#faf9f6">合</text>
+  <text x="296" y="94" text-anchor="middle" font-size="12" fill="#f6e3dd">冲和结论</text>
+  <text x="296" y="112" text-anchor="middle" font-size="12" fill="#f6e3dd">修正清单</text>
+  <text x="175" y="158" text-anchor="middle" font-size="13" fill="#6f6c63">只有经历一正一反，才能找到第三条更进化的路径</text>
+</svg>
+<figcaption><strong>合不是折中，是进化</strong>：反方修正被吸收后，结论才升级为可出门的版本。</figcaption>
+</figure>
+
+<section>
+  <div class="mod">
+    <div class="num">01</div>
+    <div class="body">
+      <h3>总则与适用范围</h3>
+      <p>本规范是评审方法学，约束「该不该出」：凡对外发布的提案、报告、文章、回复与安全披露，出门前必须走完三关。它不替代机器裁决闸的「能不能进」检查，两者分工见第 08 节。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="mod">
+    <div class="num">02</div>
+    <div class="body">
+      <h3>源流五步</h3>
+      <p>本规范非凭空创设，每一步均有台账可查。</p>
+      <table>
+        <tr><th style="width:110px">时间</th><th>事件</th></tr>
+        <tr><td class="t"><time datetime="2026-11-20" aria-label="2026年11月20日">2026-11-20</time></td><td>评测体系标准化文档首次写入「发布前正反合自攻」条款</td></tr>
+        <tr><td class="t"><time datetime="2026-11-26" aria-label="2026年11月26日">2026-11-26</time></td><td>「正反合·自攻后出手」立为元法则，写入元神记忆库</td></tr>
+        <tr><td class="t"><time datetime="2026-11-27" aria-label="2026年11月27日">2026-11-27</time></td><td>对称标准自查常态化；太玄经「一二三」认知进化框架口述确立（哲学根）</td></tr>
+        <tr><td class="t"><time datetime="2026-11-30" aria-label="2026年11月30日">2026-11-30</time></td><td>「正反合高标准评审常态化」入元法则第二十三条</td></tr>
+        <tr><td class="t"><time datetime="2026-12-01" aria-label="2026年12月1日">2026-12-01</time></td><td>璇玑总仓天权分仓成稿《正反合质量评审标准规范 v1.0》</td></tr>
+      </table>
+      <p style="margin-top:10px">思想内核出自太玄经「一二三」框架：一是正题（自己所认为的），二是反题（用最高标准对自己反向切割），最终得到的是两者的合题——只有经历一正一反，才能找到第三条更进化的路径。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="mod">
+    <div class="num">03</div>
+    <div class="body">
+      <h3>核心原则四条</h3>
+      <div class="terms">
+        <div class="term"><b>只有正没有反不成太极</b><span>未经反证核查的结论不配出门；知而不行不算立住。</span></div>
+        <div class="term"><b>自攻后出手</b><span>发布前先把自己当对手拆一遍，正反冲和后仍站得住的部分才出手。自己交是便宜学费，让外人交是天价学费。</span></div>
+        <div class="term"><b>对称标准</b><span>用对别人的最高标准同样对己；发现他人缺陷时同步反哺自检，防止「发现别人的缺陷其实是自身的缺陷」。</span></div>
+        <div class="term"><b>先立己后度人</b><span>对标他人以自身体系已立的不变量为参照物，不拿冰山一角跟人家说。</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="mod">
+    <div class="num">04</div>
+    <div class="body">
+      <h3>三关结构</h3>
+      <p>每次评审按三节展开，缺一不可。</p>
+      <div class="steps">
+        <div class="step"><span class="dot">正</span><b>正题：主张与证据</b><p>主张是什么、证据在哪、口径是否可复算。逐条对到原始出处，不凭印象。</p></div>
+        <div class="step"><span class="dot">反</span><b>反题：把自己当对手</b><p>反证核查、红蓝自攻、绕过尝试、找反例，挑战点按伤害程度排序。反不倒的才立得住。</p></div>
+        <div class="step"><span class="dot">合</span><b>合题：冲和结论与修正清单</b><p>冲和后仍站得住的结论，加上被反方修正吸收的部分。产出形态固定为两样：冲和结论＋修正清单，修正清单逐条给出去处。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="mod">
+    <div class="num">05</div>
+    <div class="body">
+      <h3>安全发现强制六条</h3>
+      <p>涉及安全发现的评审，六条全域强制、逐条执行。</p>
+      <ul>
+        <li>全量危险汇点清点，不抽样；</li>
+        <li>调用链可达性分档，不凭直觉定级；</li>
+        <li>Critical/High 须沙箱复现，复现不了主动降级；</li>
+        <li>对照官方议题查重，不报已知、不漏新账；</li>
+        <li>红蓝自攻绕过单点防护——一条防线挡不住的攻击路径才算真发现；</li>
+        <li>无法证实的发现主动降级并注明，宁可不报，不可虚报。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="mod">
+    <div class="num">06</div>
+    <div class="body">
+      <h3>对称自查四项</h3>
+      <p>对外提出任何方案、发现或批评前，用提给对方的同一标准做对称自查。</p>
+      <ul>
+        <li><strong>静默成功禁令</strong>：对外动作发出后核验上墙并留档；</li>
+        <li><strong>双指标</strong>：缺自有基准对立待办、基准前不宣称已验证；</li>
+        <li><strong>可恢复路径</strong>：可更正可撤回、保留人工关口；</li>
+        <li><strong>设计决策留痕</strong>：重要取舍写成文档。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="mod">
+    <div class="num">07</div>
+    <div class="body">
+      <h3>定谳纪律</h3>
+      <ul>
+        <li>最高严重度结论出门前必须<strong>双通道二次核验</strong>（带凭据＋匿名各测一次，必要时查公开事件流）；</li>
+        <li>单通道异常一律按待复核处理，不得定谳；</li>
+        <li>误报定谳与漏报同罪——警报撤销也要留痕，可回放。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="mod">
+    <div class="num">08</div>
+    <div class="body">
+      <h3>与裁决闸的分工</h3>
+      <p>两者同名同源、纪律同根，但管的不是同一件事，非重复建设。</p>
+      <div class="duo">
+        <div class="col in">
+          <h4>裁决闸 · 管「能不能进」</h4>
+          <ul>
+            <li>机器关卡：测试、脱敏、纪律，任一不过即拒；</li>
+            <li>fail-closed：裁决入册失败即拒合并，无人工放行；</li>
+            <li>裁决入册，只读追加、链式哈希、可独立校验。</li>
+          </ul>
+        </div>
+        <div class="col out">
+          <h4>正反合 · 管「该不该出」</h4>
+          <ul>
+            <li>评审方法学，人工与模型协同执行；</li>
+            <li>发布前自攻，三节缺一不可；</li>
+            <li>安全发现按强制六条逐条对账。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="mod">
+    <div class="num">09</div>
+    <div class="body">
+      <h3>评审文档规范</h3>
+      <ul>
+        <li>评审稿按「正／反／合」三节组织；</li>
+        <li>发现分级登记、逐项标注状态（未处置／整改中／已销号）；</li>
+        <li>增评版本化：基线 v1.0，后续 v1.1、v1.2……历史发现逐项对当前版本复核，不凭旧印象结案；</li>
+        <li>评审结论区分事实、判断与待验证项，不超称成熟度。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="mod">
+    <div class="num">10</div>
+    <div class="body">
+      <h3>实操清单（提炼版落地件）</h3>
+      <div class="steps">
+        <div class="step"><span class="dot">前</span><b>评审前</b><p>明确评审对象与基线版本；取回原文与原始数据，不凭转述或记忆开审。</p></div>
+        <div class="step"><span class="dot">中</span><b>评审中</b><p>正节逐条对账行号与数据；反节列挑战点并按伤害程度排序；每条发现登记编号与状态。</p></div>
+        <div class="step"><span class="dot">后</span><b>评审后</b><p>合节写冲和结论与修正清单，修正清单逐条给出去处；关检记录留档，可回放。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="mod">
+    <div class="num">11</div>
+    <div class="body">
+      <h3>实例参照</h3>
+      <p><time datetime="2026-12-02" aria-label="2026年12月2日">2026-12-02</time> 对一封已发出的安全披露邮件做全量评审：正节将 8 条发现的行号逐条复核到源码，全部对上；反节拆出 7 个挑战点，最硬的伤是严重度计数写错；合节裁定报告主体站得住、不发更正邮件打断对方，同时产出 5 条修正清单，转下一渠道提交时必须先改。三节各司其职，即为标准走法。</p>
+    </div>
+  </div>
+</section>
+
+<div class="note">
+  <p>来源：依据璇玑总仓天权分仓《正反合质量评审标准规范 v1.0》（<time datetime="2026-12-01" aria-label="2026年12月1日">2026-12-01</time> 成稿）及元枢节点全量规则学习档案提炼；实例取自 <time datetime="2026-12-02" aria-label="2026年12月2日">2026-12-02</time> 披露邮件评审关检记录。</p>
+  <p>边界：本规范是评审方法学，不替代机器裁决闸；两者关系以「闸管进、评审管出」为口径。修订走分支提案，过闸后并入。</p>
+</div>
+
+</div>
+<script>
+(() => {
+  const timeZone = 'Asia/Shanghai';
+  const formatter = new Intl.DateTimeFormat('en-US', {
+    timeZone, year: 'numeric', month: '2-digit', day: '2-digit'
+  });
+  const nodes = [...document.querySelectorAll('time[data-event-date]')];
+  let lastDay = '';
+  function refresh(force = false) {
+    const parts = Object.fromEntries(formatter.formatToParts(new Date())
+      .map(part => [part.type, part.value]));
+    const today = `${parts.year}-${parts.month}-${parts.day}`;
+    if (!force && today === lastDay) return;
+    lastDay = today;
+    const next = new Date(Date.UTC(+parts.year, +parts.month - 1, +parts.day + 1));
+    const tomorrow = next.toISOString().slice(0, 10);
+    for (const node of nodes) {
+      const date = node.getAttribute('datetime');
+      const [year, month, day] = date.split('-').map(Number);
+      const absolute = `${year}年${month}月${day}日`;
+      node.setAttribute('aria-label', absolute);
+      node.textContent = date === today ? '今天' : date === tomorrow ? '明天' : absolute;
+    }
+  }
+  refresh(true);
+  setInterval(() => refresh(), 1000);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) refresh(true);
+  });
+  window.addEventListener('pageshow', () => refresh(true));
+})();
+</script>
+</body>
+</html>
